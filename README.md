@@ -174,9 +174,3 @@ Follow along for more full-stack development tutorials, modern web technologies,
 ## 📝 License
 
 This project is open source and available under the [MIT License](LICENSE).
-
----
-
-**Happy Coding!** 🚀
-
-Let me know if you'd like me to generate a version with your actual GitHub repo, YouTube URL, or banner image suggestions!
